@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=9f7e4484-cec9-41a9-8a55-cbb318169bdc
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cheers, in practice · toast.design</title>
+<meta name="description" content="An interactive companion to the Cheers design system. Explore the foundations, try components, and see how they work together in Toast Local.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="assets/toast-glyph-orange.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cheers, in practice · toast.design">
+<meta property="og:description" content="Explore the foundations, try components, and see how they work together in Toast Local.">
+<meta property="og:image" content="assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="cheers.css">
+<link rel="stylesheet" href="landing.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<!-- shell:header -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="si-go" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="si-back" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+  <symbol id="si-ext" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+  <symbol id="si-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+  <symbol id="si-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+  <symbol id="si-close" viewBox="0 0 24 24"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></symbol>
+  <symbol id="si-pause" viewBox="0 0 24 24"><path d="M9 6v12"/><path d="M15 6v12"/></symbol>
+  <symbol id="si-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="si-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+  <symbol id="si-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 12h16"/><path d="M12 4c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z"/></symbol>
+  <symbol id="si-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M5 15V6a1 1 0 0 1 1-1h9"/></symbol>
+  <symbol id="si-reset" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></symbol>
+  <symbol id="si-share" viewBox="0 0 24 24"><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/><path d="M5 13v6h14v-6"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-current="page"><img src="assets/toast-glyph-orange.svg" alt="" width="22" height="22"><span>toast.design</span><span class="sep" aria-hidden="true">/</span><span>Cheers</span><span class="vh"> home</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="foundations.html">Foundations</a>
+    <a href="components.html">Components</a>
+    <a href="in-practice.html">In practice</a>
+  </nav>
+  <button type="button" class="search-open" data-search-open aria-haspopup="dialog"><svg class="si si-sm" aria-hidden="true"><use href="#si-search"/></svg><span class="so-label">Search</span><span class="vh"> components and foundations</span><kbd aria-hidden="true">/</kbd></button>
+  <button type="button" class="icon-site menu-btn" aria-expanded="false" aria-controls="site-menu"><svg class="si" aria-hidden="true"><use href="#si-menu"/></svg><span class="vh">Menu</span></button>
+</header>
+<nav id="site-menu" class="menu-panel" aria-label="Main" hidden>
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="foundations.html">Foundations</a>
+  <a href="components.html">Components</a>
+  <a href="in-practice.html">In practice</a>
+</nav>
+<dialog id="search-dialog" class="search-dialog" aria-label="Search">
+  <div class="sd-field">
+    <svg class="si" aria-hidden="true"><use href="#si-search"/></svg>
+    <input id="search-input" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" autocomplete="off" spellcheck="false" placeholder="Search components, aliases, foundations" aria-label="Search">
+    <form method="dialog"><button class="icon-site" type="submit" style="border:0"><svg class="si" aria-hidden="true"><use href="#si-close"/></svg><span class="vh">Close search</span></button></form>
+  </div>
+  <ul id="search-results" class="sd-results" role="listbox" aria-label="Results"></ul>
+  <p class="sd-foot"><span>↑ ↓ to move</span><span>Enter to open</span><span>Esc to close</span></p>
+  <p id="search-status" class="vh" role="status"></p>
+</dialog>
+<!-- /shell:header -->
+<main id="main" class="site-main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title" class="d-hero">Cheers, in practice.</h1>
+      <p class="d-lede">Explore the foundations, try components, and see how they work together in Toast Local.</p>
+      <div class="hero-actions">
+        <a class="btn-site primary" href="in-practice.html">Explore in practice<svg class="si si-go" aria-hidden="true"><use href="#si-go"/></svg></a>
+        <a class="btn-site secondary" href="components.html">Browse components</a>
+      </div>
+    </div>
+
+    <div class="eco" aria-labelledby="eco-title">
+      <h2 id="eco-title" class="vh">Component orbit</h2>
+      <div class="globe-wrap" data-view="globe"><div class="globe" aria-hidden="true"></div></div>
+      <div class="readout">
+        <p class="ro-meta"><span class="ro-n num">01</span><span class="ro-count num">of 18</span><span class="ro-cat">Buttons</span><span class="ro-status">In progress</span></p>
+        <p class="ro-t">Button CTA</p>
+        <p class="ro-d">The main action on a screen, in Primary, Secondary and Tertiary weights.</p>
+        <div class="ro-go">
+          <a class="btn-site primary sm ro-open" href="components.html#button-cta"><span class="ro-label">Open Button CTA</span><svg class="si si-sm si-go" aria-hidden="true"><use href="#si-go"/></svg></a>
+          <a class="link-site sm ro-figma" href="https://www.figma.com/design/Sx9ZF9IWSSWLpeBb0h0DJ4/?node-id=578-1159" target="_blank" rel="noopener"><span>Open in Figma</span><svg class="si si-sm" aria-hidden="true"><use href="#si-ext"/></svg><span class="vh">(opens in a new tab)</span></a>
+        </div>
+      </div>
+      <div class="eco-bar">
+        <p class="eco-hint d-small muted"><span class="hint-fine">Drag to turn. Select a card, then open it.</span><span class="hint-touch">Swipe to turn. Tap a card to select it.</span></p>
+        <div class="eco-controls" role="group" aria-label="Orbit controls">
+          <button type="button" class="icon-site" data-step="-1" aria-label="Previous component"><svg class="si" aria-hidden="true"><use href="#si-back"/></svg></button>
+          <button type="button" class="icon-site" data-step="1" aria-label="Next component"><svg class="si" aria-hidden="true"><use href="#si-go"/></svg></button>
+          <button type="button" class="icon-site motion-toggle" aria-pressed="false" aria-label="Pause motion"><svg class="si si-pause" aria-hidden="true"><use href="#si-pause"/></svg><svg class="si si-play" aria-hidden="true"><use href="#si-play"/></svg></button>
+          <button type="button" class="icon-site view-toggle" aria-pressed="false" aria-label="Show all as a grid"><svg class="si si-grid" aria-hidden="true"><use href="#si-grid"/></svg><svg class="si si-globe" aria-hidden="true"><use href="#si-globe"/></svg></button>
+        </div>
+      </div>
+      <p class="vh eco-status" role="status"></p>
+    </div>
+  </section>
+
+  <section class="entries" aria-labelledby="entries-title">
+    <div class="entries-head"><h2 id="entries-title" class="d-h2">In practice</h2><a class="link-site sm" href="in-practice.html">Open the workspace</a></div>
+    <ul class="entry-list">
+      <li><a class="entry" href="in-practice.html?flow=browse"><img src="assets/cheers/photos/saffron-garden-unsplash.webp" alt="" width="343" height="231" loading="lazy"><span class="body"><span class="n">1 · Toast Local Home</span><h3>Browse restaurants<svg class="si si-go" aria-hidden="true"><use href="#si-go"/></svg></h3><p>Header and filters, photo carousels, favorites, and loading that recovers from an error.</p></span></a></li>
+      <li><a class="entry" href="in-practice.html?flow=item"><img src="assets/cheers/photos/ramen-hood-unsplash.webp" alt="" width="1000" height="667" loading="lazy"><span class="body"><span class="n">2 · Item detail</span><h3>Customize an item<svg class="si si-go" aria-hidden="true"><use href="#si-go"/></svg></h3><p>Required and optional modifiers, a sold-out option, quantity and a computed Add to cart.</p></span></a></li>
+      <li><a class="entry" href="in-practice.html?flow=checkout"><img src="assets/cheers/photos/ramen-hood-2-unsplash.webp" alt="" width="800" height="1000" loading="lazy"><span class="body"><span class="n">3 · Checkout</span><h3>Review checkout<svg class="si si-go" aria-hidden="true"><use href="#si-go"/></svg></h3><p>Cart edits, delivery or pickup, tip, validation, and a payment decline you can recover from.</p></span></a></li>
+    </ul>
+  </section>
+
+  <nav class="home-index" aria-labelledby="index-title">
+    <h2 id="index-title" class="d-label" style="margin-bottom:8px">Components by category</h2>
+    <ul>
+<!-- registry:home -->
+<li><a href="components.html#button-cta"><span class="hl-name">Buttons</span><span class="hl-items">Button CTA · Text CTA · Floating Footer</span></a></li>
+<li><a href="components.html#checkbox"><span class="hl-name">Selectors</span><span class="hl-items">Checkbox · Radio Button · Toggle · Tip Option</span></a></li>
+<li><a href="components.html#text-input"><span class="hl-name">Input Fields</span><span class="hl-items">Text Input · Phone Input · Dropdown · Card Input</span></a></li>
+<li><a href="components.html#quantity-picker"><span class="hl-name">Quantity Counters</span><span class="hl-items">Quantity Picker · Quick Add</span></a></li>
+<li><a href="components.html#skeleton"><span class="hl-name">Loading states</span><span class="hl-items">Skeleton</span></a></li>
+<li><a href="components.html#app-header"><span class="hl-name">Headers</span><span class="hl-items">App Header · Filter Chip · Segmented Control · BottomNav</span></a></li>
+<li><a href="components.html#content-card"><span class="hl-name">Cards</span><span class="hl-items">Content Card · Rx Card Lg · Favorites Card</span></a></li>
+<li><a href="components.html#list-item"><span class="hl-name">Lists</span><span class="hl-items">List Item · Modifiers · Item-row · Order Total</span></a></li>
+<li><a href="components.html#sheet"><span class="hl-name">Modals / Sheets / Alerts</span><span class="hl-items">Sheet · Centered Modal · Snackbar · Tooltip Prompt</span></a></li>
+<li><a href="components.html#push"><span class="hl-name">Push</span><span class="hl-items">Push Notification</span></a></li>
+<li><a href="components.html#icons"><span class="hl-name">Icons</span><span class="hl-items">Utility icons</span></a></li>
+<!-- /registry:home -->
+    </ul>
+  </nav>
+</main>
+<!-- shell:footer -->
+<footer class="site-footer">
+  <p>Cheers, in practice · Interactive demo · sample data. Restaurants, people and orders are illustrative.</p>
+  <nav aria-label="Resources">
+    <a href="https://www.figma.com/design/Sx9ZF9IWSSWLpeBb0h0DJ4/" target="_blank" rel="noopener">Cheers in Figma<span class="vh"> (opens in a new tab)</span></a>
+    <a href="https://github.toasttab.com/cieragivens-toast/toast-design-cheers" target="_blank" rel="noopener">Contribute<span class="vh"> (repository, opens in a new tab)</span></a>
+  </nav>
+</footer>
+<!-- /shell:footer -->
+<script src="registry.js"></script>
+<script src="icons.js"></script>
+<script src="fixtures.js"></script>
+<script src="cheers.js"></script>
+<script src="shell.js"></script>
+<script src="orbit-catalog.js"></script>
+<script src="landing.js"></script>
+</body>
+</html>

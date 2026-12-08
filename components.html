@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=9f7e4484-cec9-41a9-8a55-cbb318169bdc
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Components · Cheers · toast.design</title>
+<meta name="description" content="The current Cheers components: live examples, supported variants and states, usage guidance and exact Figma sources.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/svg+xml" href="assets/toast-glyph-orange.svg">
+<link rel="preload" href="assets/fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="cheers.css">
+<link rel="stylesheet" href="in-practice.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+<!-- shell:header -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="si-go" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="si-back" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+  <symbol id="si-ext" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+  <symbol id="si-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+  <symbol id="si-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+  <symbol id="si-close" viewBox="0 0 24 24"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></symbol>
+  <symbol id="si-pause" viewBox="0 0 24 24"><path d="M9 6v12"/><path d="M15 6v12"/></symbol>
+  <symbol id="si-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="si-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+  <symbol id="si-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 12h16"/><path d="M12 4c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z"/></symbol>
+  <symbol id="si-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M5 15V6a1 1 0 0 1 1-1h9"/></symbol>
+  <symbol id="si-reset" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></symbol>
+  <symbol id="si-share" viewBox="0 0 24 24"><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/><path d="M5 13v6h14v-6"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="assets/toast-glyph-orange.svg" alt="" width="22" height="22"><span>toast.design</span><span class="sep" aria-hidden="true">/</span><span>Cheers</span><span class="vh"> home</span></a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="foundations.html">Foundations</a>
+    <a href="components.html" aria-current="page">Components</a>
+    <a href="in-practice.html">In practice</a>
+  </nav>
+  <button type="button" class="search-open" data-search-open aria-haspopup="dialog"><svg class="si si-sm" aria-hidden="true"><use href="#si-search"/></svg><span class="so-label">Search</span><span class="vh"> components and foundations</span><kbd aria-hidden="true">/</kbd></button>
+  <button type="button" class="icon-site menu-btn" aria-expanded="false" aria-controls="site-menu"><svg class="si" aria-hidden="true"><use href="#si-menu"/></svg><span class="vh">Menu</span></button>
+</header>
+<nav id="site-menu" class="menu-panel" aria-label="Main" hidden>
+  <a href="index.html">Home</a>
+  <a href="foundations.html">Foundations</a>
+  <a href="components.html" aria-current="page">Components</a>
+  <a href="in-practice.html">In practice</a>
+</nav>
+<dialog id="search-dialog" class="search-dialog" aria-label="Search">
+  <div class="sd-field">
+    <svg class="si" aria-hidden="true"><use href="#si-search"/></svg>
+    <input id="search-input" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" autocomplete="off" spellcheck="false" placeholder="Search components, aliases, foundations" aria-label="Search">
+    <form method="dialog"><button class="icon-site" type="submit" style="border:0"><svg class="si" aria-hidden="true"><use href="#si-close"/></svg><span class="vh">Close search</span></button></form>
+  </div>
+  <ul id="search-results" class="sd-results" role="listbox" aria-label="Results"></ul>
+  <p class="sd-foot"><span>↑ ↓ to move</span><span>Enter to open</span><span>Esc to close</span></p>
+  <p id="search-status" class="vh" role="status"></p>
+</dialog>
+<!-- /shell:header -->
+<main id="main" class="site-main page">
+  <div class="with-rail">
+    <nav class="rail" id="rail" aria-label="Components"></nav>
+    <div>
+      <div id="index">
+        <header class="ci-intro">
+          <h1 class="d-h1">Components</h1>
+          <p class="d-lede">The current Cheers library, by category. Each page has a live example with the states Figma supports, short guidance, and a link to the exact Figma source.</p>
+          <p><button type="button" class="btn-site secondary sm" data-search-open><svg class="si si-sm" aria-hidden="true"><use href="#si-search"/></svg>Search components</button></p>
+        </header>
+<!-- registry:index -->
+<section class="ci-group" aria-labelledby="cat-buttons"><h2 id="cat-buttons" class="d-h3">Buttons</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#button-cta" data-id="button-cta"><span class="ci-name">Button CTA</span><span class="ci-purpose">The main action on a screen, in Primary, Secondary and Tertiary weights.</span><span class="ci-meta">Live example · In progress</span></a></li>
+  <li><a class="ci-item" href="#text-cta" data-id="text-cta"><span class="ci-name">Text CTA</span><span class="ci-purpose">A text-only action for low-emphasis or space-constrained moments.</span><span class="ci-meta">Live example · In progress</span></a></li>
+  <li><a class="ci-item" href="#floating-footer" data-id="floating-footer"><span class="ci-name">Floating Footer</span><span class="ci-purpose">A sticky bottom action that fades the content scrolling behind it.</span><span class="ci-meta">Live example · In progress</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-selectors"><h2 id="cat-selectors" class="d-h3">Selectors</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#checkbox" data-id="checkbox"><span class="ci-name">Checkbox</span><span class="ci-purpose">Choose any number of options, including none.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+  <li><a class="ci-item" href="#radio" data-id="radio"><span class="ci-name">Radio Button</span><span class="ci-purpose">Choose exactly one option from a short list.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+  <li><a class="ci-item" href="#toggle" data-id="toggle"><span class="ci-name">Toggle</span><span class="ci-purpose">An on/off setting that takes effect immediately.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+  <li><a class="ci-item" href="#tip-option" data-id="tip-option"><span class="ci-name">Tip Option</span><span class="ci-purpose">One choice in the checkout tip row, showing the percentage and the amount.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-inputs"><h2 id="cat-inputs" class="d-h3">Input Fields</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#text-input" data-id="text-input"><span class="ci-name">Text Input</span><span class="ci-purpose">A labeled single- or multi-line text field with helper or error text.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+  <li><a class="ci-item" href="#phone-input" data-id="phone-input"><span class="ci-name">Phone Input</span><span class="ci-purpose">A phone number field with a country code prefix.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+  <li><a class="ci-item" href="#dropdown" data-id="dropdown"><span class="ci-name">Dropdown</span><span class="ci-purpose">Choose one value from a list in a field.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+  <li><a class="ci-item" href="#card-input" data-id="card-input"><span class="ci-name">Card Input</span><span class="ci-purpose">A card number field with validated and error states.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-quantity"><h2 id="cat-quantity" class="d-h3">Quantity Counters</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#quantity-picker" data-id="quantity-picker"><span class="ci-name">Quantity Picker</span><span class="ci-purpose">Change how many of an item, with visible bounds.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+  <li><a class="ci-item" href="#quick-add" data-id="quick-add"><span class="ci-name">Quick Add</span><span class="ci-purpose">A compact stepper for menu and cart rows; at 1, minus becomes delete.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-loading"><h2 id="cat-loading" class="d-h3">Loading states</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#skeleton" data-id="skeleton"><span class="ci-name">Skeleton</span><span class="ci-purpose">Placeholder blocks for the first load of a list or card feed.</span><span class="ci-meta">Live example · Needs review</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-headers"><h2 id="cat-headers" class="d-h3">Headers</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#app-header" data-id="app-header"><span class="ci-name">App Header</span><span class="ci-purpose">The Toast Local title bar: Main on Home, Sub with a centered title on pushed screens.</span><span class="ci-meta">Live example · In progress</span></a></li>
+  <li><a class="ci-item" href="#filter-chip" data-id="filter-chip"><span class="ci-name">Filter Chip</span><span class="ci-purpose">A selectable filter, with or without an icon.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#segmented-control" data-id="segmented-control"><span class="ci-name">Segmented Control</span><span class="ci-purpose">Switch between a few mutually exclusive views, such as Delivery and Pickup.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#bottom-nav" data-id="bottom-nav"><span class="ci-name">BottomNav</span><span class="ci-purpose">The floating Toast Local tab bar with a separate search button.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-cards"><h2 id="cat-cards" class="d-h3">Cards</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#content-card" data-id="content-card"><span class="ci-name">Content Card</span><span class="ci-purpose">The Home feed card: photo, name, rating, distance and time.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#rx-card-lg" data-id="rx-card-lg"><span class="ci-name">Rx Card Lg</span><span class="ci-purpose">A large restaurant card for feeds, with fulfillment and promo lines.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#favorites-card" data-id="favorites-card"><span class="ci-name">Favorites Card</span><span class="ci-purpose">A prompt row of favorite restaurants, or an invitation to add the first one.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-lists"><h2 id="cat-lists" class="d-h3">Lists</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#list-item" data-id="list-item"><span class="ci-name">List Item</span><span class="ci-purpose">A row for pages and sheets: leading icon, title and subtitle, trailing action.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#modifiers" data-id="modifiers"><span class="ci-name">Modifiers</span><span class="ci-purpose">Required (radio) and optional (checkbox) choice groups on item detail.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#item-row" data-id="item-row"><span class="ci-name">Item-row</span><span class="ci-purpose">A cart line: thumbnail, name, modifiers, price and an inline stepper.</span><span class="ci-meta">Live example · In progress</span></a></li>
+  <li><a class="ci-item" href="#order-total" data-id="order-total"><span class="ci-name">Order Total</span><span class="ci-purpose">The cart summary: subtotal, tax, fees, tip and total.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-overlays"><h2 id="cat-overlays" class="d-h3">Modals / Sheets / Alerts</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#sheet" data-id="sheet"><span class="ci-name">Sheet</span><span class="ci-purpose">A bottom sheet that rises over a 40% scrim and hugs its content.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#centered-modal" data-id="centered-modal"><span class="ci-name">Centered Modal</span><span class="ci-purpose">An interrupting dialog for blocking problems, with one clear action.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#snackbar" data-id="snackbar"><span class="ci-name">Snackbar</span><span class="ci-purpose">A nonblocking confirmation or warning near the bottom of the screen.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+  <li><a class="ci-item" href="#tooltip-prompt" data-id="tooltip-prompt"><span class="ci-name">Tooltip Prompt</span><span class="ci-purpose">A contextual prompt pointing at a control, with a dismiss button.</span><span class="ci-meta">Live example · Implemented</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-push"><h2 id="cat-push" class="d-h3">Push</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#push" data-id="push"><span class="ci-name">Push Notification</span><span class="ci-purpose">An order or booking status notification delivered outside the app.</span><span class="ci-meta">Live example · Status not marked</span></a></li>
+</ul></section>
+<section class="ci-group" aria-labelledby="cat-icons"><h2 id="cat-icons" class="d-h3">Icons</h2><ul class="ci-list">
+  <li><a class="ci-item" href="#icons" data-id="icons"><span class="ci-name">Utility icons</span><span class="ci-purpose">The Toast Local utility icon set, exported from Figma and colored by icon roles.</span><span class="ci-meta">Live example · In progress</span></a></li>
+</ul></section>
+<!-- /registry:index -->
+      </div>
+      <article id="detail" hidden aria-live="off"></article>
+    </div>
+  </div>
+</main>
+<!-- shell:footer -->
+<footer class="site-footer">
+  <p>Cheers, in practice · Interactive demo · sample data. Restaurants, people and orders are illustrative.</p>
+  <nav aria-label="Resources">
+    <a href="https://www.figma.com/design/Sx9ZF9IWSSWLpeBb0h0DJ4/" target="_blank" rel="noopener">Cheers in Figma<span class="vh"> (opens in a new tab)</span></a>
+    <a href="https://github.toasttab.com/cieragivens-toast/toast-design-cheers" target="_blank" rel="noopener">Contribute<span class="vh"> (repository, opens in a new tab)</span></a>
+  </nav>
+</footer>
+<!-- /shell:footer -->
+<script src="registry.js"></script>
+<script src="icons.js"></script>
+<script src="fixtures.js"></script>
+<script src="cheers.js"></script>
+<script src="shell.js"></script>
+<script src="components-page.js"></script>
+</body>
+</html>

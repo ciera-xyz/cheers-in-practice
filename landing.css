@@ -1,0 +1,118 @@
+/* Home: a short invitation beside the orbit of live component cards, then three in-practice entry points.
+   The orbit is a projection layer (aria-hidden); the readout, controls, grid view and links are the
+   accessible paths. Card transforms are written every frame by landing.js, so no CSS transition ever
+   touches transform or opacity on a card. Specimen styles (.ts-*) frame components from cheers.css. */
+.hero { display: grid; grid-template-columns: minmax(320px, 5fr) 7fr; align-items: center; gap: 32px; max-width: var(--site-max); min-height: min(calc(100svh - var(--site-header-h)), 860px); margin: 0 auto; padding: 16px var(--site-gutter) 48px; }
+.hero-copy { display: grid; gap: 20px; align-content: center; max-width: 540px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px; }
+
+.eco { position: relative; display: grid; gap: 16px; min-width: 0; }
+.globe-wrap { position: relative; height: clamp(520px, 64svh, 620px); cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; contain: layout paint; }
+.globe-wrap.is-dragging { cursor: grabbing; }
+.globe { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+.tile { position: absolute; left: 0; top: 0; display: block; overflow: hidden; border-radius: var(--tl-radius-large); background: var(--tl-surface-default); color: var(--tl-text-default); text-decoration: none; box-shadow: 0 1px 2px rgba(37, 37, 37, .06), 0 14px 32px -18px rgba(37, 37, 37, .32); transform-origin: 50% 50%; will-change: transform, opacity; -webkit-tap-highlight-color: transparent; opacity: 0; transition: box-shadow var(--site-std) var(--site-ease); }
+.tile.is-hot { box-shadow: 0 2px 4px rgba(37, 37, 37, .07), 0 22px 44px -20px rgba(37, 37, 37, .4); cursor: pointer; }
+.tile.is-current { box-shadow: 0 2px 6px rgba(37, 37, 37, .08), 0 28px 56px -22px rgba(37, 37, 37, .46); }
+.tile-media { position: absolute; inset: 0; }
+.tile-art { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: hidden; pointer-events: none; user-select: none; }
+.tile-cap { display: none; }
+
+.globe-wrap[data-view="grid"] { height: auto; cursor: default; touch-action: auto; contain: none; }
+.globe-wrap[data-view="grid"] .globe { position: static; width: auto; height: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 24px 16px; }
+.globe-wrap[data-view="grid"] .tile { overflow: visible; position: relative; width: auto !important; height: auto !important; opacity: 1; will-change: auto; background: none; box-shadow: none; border-radius: 0; display: grid; gap: 8px; align-content: start; }
+.globe-wrap[data-view="grid"] .tile-media { position: relative; inset: auto; aspect-ratio: 1; overflow: hidden; border-radius: var(--tl-radius-large); background: var(--tl-surface-default); box-shadow: 0 0 0 1px var(--site-rule); }
+.globe-wrap[data-view="grid"] .tile-art { width: auto; height: auto; transform-origin: 0 0; }
+.globe-wrap[data-view="grid"] .tile-cap { display: grid; gap: 2px; }
+.globe-wrap[data-view="grid"] .tile:hover .tile-name, .globe-wrap[data-view="grid"] .tile.is-current .tile-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--tl-brand-default); }
+.tile-name { font: var(--tl-type-subtext-semi); }
+.tile-act { color: var(--site-muted); font: var(--tl-type-label-regular); }
+
+.readout { display: grid; gap: 8px; align-content: start; max-width: 560px; }
+.readout.is-swap > * { animation: ro-in 160ms var(--site-ease-out); }
+@keyframes ro-in { from { opacity: .35; transform: translateY(3px); } }
+.ro-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: var(--tl-type-subtext-semi); color: var(--site-muted); }
+.ro-n { color: var(--tl-text-default); }
+.ro-cat { padding-left: 12px; border-left: 1px solid var(--site-rule); color: var(--tl-text-default); }
+.ro-status { padding: 1px 8px; border-radius: var(--tl-radius-capsule); background: var(--tl-bg-subtle); color: var(--tl-text-default); font: var(--tl-type-label-semi); line-height: 20px; }
+.ro-t { font: var(--tl-type-head-2-medium); }
+.ro-d { color: var(--site-muted); max-width: 52ch; min-height: 40px; }
+.ro-go { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding-top: 4px; }
+.ro-figma[hidden] { display: none; }
+.eco-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.eco-controls { display: flex; gap: 8px; }
+.motion-toggle .si-play, .motion-toggle[aria-pressed="true"] .si-pause { display: none; }
+.motion-toggle[aria-pressed="true"] .si-play { display: block; }
+.view-toggle .si-globe, .view-toggle[aria-pressed="true"] .si-grid { display: none; }
+.view-toggle[aria-pressed="true"] .si-globe { display: block; }
+.eco-hint .hint-touch { display: none; }
+.eco:has(.globe-wrap[data-view="grid"]) .eco-hint { visibility: hidden; }
+@media (hover: none) { .eco-hint .hint-fine { display: none; } .eco-hint .hint-touch { display: inline; } }
+
+/* In practice entry points */
+.entries { max-width: var(--site-max); margin: 0 auto; padding: 48px var(--site-gutter) 32px; }
+.entries-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px; }
+.entry-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.entry { display: grid; grid-template-rows: auto 1fr; overflow: hidden; border-radius: var(--tl-radius-xx-large); border: 1px solid var(--site-rule); color: inherit; text-decoration: none; background: var(--tl-surface-default); transition: border-color var(--site-fast) var(--site-ease), transform var(--site-std) var(--site-ease-out); }
+.entry:hover { border-color: var(--tl-border-focus); }
+.entry:hover .si-go { transform: translateX(3px); }
+.entry img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.entry .body { display: grid; gap: 6px; align-content: start; padding: 20px; }
+.entry .n { font: var(--tl-type-label-semi-caps); color: var(--site-muted); }
+.entry h3 { font: var(--tl-type-head-2-medium); display: flex; align-items: center; gap: 8px; }
+.entry p { font: var(--tl-type-subtext-regular); color: var(--site-muted); }
+.entry .si-go { transition: transform var(--site-std) var(--site-ease-out); }
+.home-index { max-width: var(--site-max); margin: 0 auto; padding: 16px var(--site-gutter) 72px; }
+.home-index ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 32px; }
+.home-index a { display: grid; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--site-rule); color: inherit; text-decoration: none; }
+.home-index a:hover .hl-name { text-decoration: underline; text-underline-offset: 4px; }
+.hl-name { font: var(--tl-type-body-semi); }
+.hl-items { font: var(--tl-type-label-regular); color: var(--site-muted); }
+
+/* Orbit specimens: real components at design size, scaled down by the orbit */
+.ts-pad { position: absolute; inset: 0; padding: 24px; display: flex; flex-direction: column; }
+.ts-center { justify-content: center; }
+.ts-stack { display: flex; flex-direction: column; gap: 12px; }
+.ts-cc { align-items: center; }
+.ts-big { font: var(--tl-type-head-3-medium); }
+.ts-cap { font: var(--tl-type-subtext-regular); color: var(--tl-text-secondary); }
+.ts-type { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 26px; background: var(--tl-surface-secondary); }
+.ts-aa { font: 500 176px/0.9 var(--tl-font-family); letter-spacing: -.04em; }
+.ts-line { display: block; font: var(--tl-type-display-3-medium); margin-bottom: 6px; }
+.ts-palette { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(6, 1fr); }
+.ts-palette > div { position: relative; }
+.ts-palette > div > span { position: absolute; left: 50%; bottom: 16px; transform-origin: 0 50%; transform: rotate(-90deg) translateY(-50%); white-space: nowrap; font: 400 16px/1 var(--tl-font-family); }
+.ts-palette b { font-weight: 500; }
+.ts-snack .tl-snackbar { position: static; opacity: 1; transform: none; }
+.ts-nav { position: absolute; inset: 0; }
+.ts-nav img { width: 100%; height: 100%; object-fit: cover; }
+.ts-nav .tl-bottomnav { position: absolute; left: -16px; right: -16px; bottom: 0; }
+.ts-sheet { position: absolute; inset: 0; background: url("assets/cheers/photos/saffron-garden-unsplash.webp") center / cover; }
+.ts-sheet .tl-sheet { position: absolute; }
+.ts-sheet .tl-sheet-foot { padding-bottom: 24px; }
+.ts-hdr { position: absolute; inset: 0; display: grid; align-content: center; background: var(--tl-surface-default); }
+.ts-bars { display: flex; align-items: flex-end; gap: 12px; height: 100px; }
+.ts-bars span { display: block; background: var(--tl-brand-default); border-radius: 2px; }
+.ts-radii { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 24px; }
+.ts-radii span { display: grid; place-items: center; height: 64px; background: var(--tl-bg-subtle); font: var(--tl-type-subtext-semi); }
+
+@media (max-width: 1023px) {
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; padding-top: 32px; gap: 24px; }
+  .globe-wrap { height: clamp(400px, 60vw, 560px); }
+  .entry-list { grid-template-columns: minmax(0, 1fr); }
+  .entry { grid-template-columns: 200px minmax(0, 1fr); grid-template-rows: none; }
+  .entry img { height: 100%; aspect-ratio: auto; }
+}
+@media (max-width: 599px) {
+  .hero { padding-top: 16px; padding-bottom: 24px; gap: 8px; }
+  .hero-copy { gap: 12px; }
+  .globe-wrap { height: 380px; margin: 0 calc(-1 * var(--site-gutter)); }
+  .globe-wrap[data-view="grid"] { margin: 0; }
+  .globe-wrap[data-view="grid"] .globe { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+  .ro-d { min-height: 0; }
+  .eco-bar { flex-direction: column-reverse; align-items: stretch; }
+  .eco-controls { justify-content: space-between; }
+  .entry { grid-template-columns: minmax(0, 1fr); }
+  .entry img { aspect-ratio: 16 / 9; }
+}
+html:not(.js) .eco { display: none; }
+@media (forced-colors: active) { .tile.is-current .tile-media, .tile.is-hot .tile-media { outline: 2px solid Highlight; outline-offset: 2px; } }

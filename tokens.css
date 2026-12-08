@@ -1,0 +1,199 @@
+/* Generated from tokens.json by scripts/build-tokens.mjs. Do not edit by hand.
+   Source: Cheers https://www.figma.com/design/Sx9ZF9IWSSWLpeBb0h0DJ4/ (exported 2026-12-03). Light mode only. */
+:root {
+  /* TL / Primitives (VariableCollectionId:569:2) */
+  --tl-brand-orange-100: #C12700;
+  --tl-brand-orange-50: #FF4C00;
+  --tl-brand-orange-00: #FDF3F2;
+  --tl-brand-yellow-50: #FFB700;
+  --tl-brand-yellow-30: #FFCD36;
+  --tl-brand-yellow-00: #FEF6D9;
+  --tl-brand-green-75: #006C61;
+  --tl-brand-green-60: #178268;
+  --tl-brand-green-50: #2D996E;
+  --tl-brand-green-00: #E9F8EA;
+  --tl-brand-teal-80: #1F5959;
+  --tl-brand-teal-50: #3DB2B2;
+  --tl-brand-teal-00: #ECF7F7;
+  --tl-brand-pink-75: #B34277;
+  --tl-brand-pink-50: #E386B3;
+  --tl-brand-pink-00: #FFF4FE;
+  --tl-brand-local-blue-100: #2336A1;
+  --tl-brand-local-blue-75: #2E69AF;
+  --tl-brand-local-blue-30: #81C2F7;
+  --tl-brand-local-blue-00: #D3E8FF;
+  --tl-foundations-neutral-0: #FFFFFF;
+  --tl-foundations-neutral-0-70: #FFFFFFB2;
+  --tl-foundations-neutral-0-80: #FFFFFFCC;
+  --tl-foundations-neutral-5: #FBFBFB;
+  --tl-foundations-neutral-10: #F7F7F7;
+  --tl-foundations-neutral-20: #F0F0F0;
+  --tl-foundations-neutral-25: #EDEDED;
+  --tl-foundations-neutral-30: #E7DAD0;
+  --tl-foundations-gray-30: #D6D5D4;
+  --tl-foundations-tan-50: #D5C7B8;
+  --tl-foundations-tan-100: #FF4C00;
+  --tl-foundations-neutral-40: #BAB7B5;
+  --tl-foundations-neutral-40-35: #BAB7B559;
+  --tl-foundations-neutral-40-40: #BAB7B566;
+  --tl-foundations-neutral-50: #B1A79E;
+  --tl-foundations-neutral-60: #847E7A;
+  --tl-foundations-neutral-70: #666666;
+  --tl-foundations-neutral-90: #252525;
+  --tl-foundations-neutral-90-30: #2525254D;
+  --tl-foundations-neutral-100: #000000;
+  --tl-foundations-neutral-100-40: #00000066;
+  --tl-buffet-terra-cota-75: #D40023;
+  --tl-buffet-quince-yellow-50: #FFA400;
+  --tl-buffet-grass-75: #227800;
+  --tl-buffet-blue-50: #2E52B2;
+  --tl-focus-tab-focus-blue: #0B77DB;
+  /* TL / Color (VariableCollectionId:570:2) */
+  --tl-text-default: var(--tl-foundations-neutral-90);
+  --tl-text-default-inverse: var(--tl-foundations-neutral-0);
+  --tl-text-secondary: var(--tl-foundations-neutral-70);
+  --tl-text-secondary-inverse: var(--tl-foundations-neutral-10);
+  --tl-text-action: var(--tl-foundations-neutral-90);
+  --tl-text-bullet: var(--tl-foundations-tan-50);
+  --tl-text-default-disabled: var(--tl-foundations-neutral-90-30);
+  --tl-text-default-inverse-disabled: var(--tl-foundations-neutral-0-70);
+  --tl-bg-action: var(--tl-foundations-neutral-90);
+  --tl-bg-action-inverse: var(--tl-foundations-neutral-0);
+  --tl-bg-action-highlight: var(--tl-foundations-neutral-60);
+  --tl-bg-subtle: var(--tl-foundations-neutral-20);
+  --tl-bg-secondary: var(--tl-foundations-neutral-25);
+  --tl-bg-action-disabled: var(--tl-foundations-neutral-90-30);
+  --tl-bg-overlay-card: var(--tl-foundations-neutral-100-40);
+  --tl-bg-overlay-icon: var(--tl-foundations-neutral-0-80);
+  --tl-bg-expression-1-bold: var(--tl-brand-green-75);
+  --tl-bg-expression-1: var(--tl-brand-green-50);
+  --tl-bg-expression-1-subtle: var(--tl-brand-green-00);
+  --tl-bg-expression-2-bold: var(--tl-brand-teal-80);
+  --tl-bg-expression-2: var(--tl-brand-teal-50);
+  --tl-bg-expression-2-subtle: var(--tl-brand-teal-00);
+  --tl-bg-expression-3-bold: var(--tl-brand-pink-75);
+  --tl-bg-expression-3: var(--tl-brand-pink-50);
+  --tl-bg-expression-3-subtle: var(--tl-brand-pink-00);
+  --tl-bg-expression-4-bold: var(--tl-brand-yellow-50);
+  --tl-bg-expression-4: var(--tl-brand-yellow-30);
+  --tl-bg-expression-4-subtle: var(--tl-brand-yellow-00);
+  --tl-bg-expression-5-extra-bold: var(--tl-brand-local-blue-100);
+  --tl-bg-expression-5-bold: var(--tl-brand-local-blue-75);
+  --tl-bg-expression-5: var(--tl-brand-local-blue-30);
+  --tl-bg-expression-5-subtle: var(--tl-brand-local-blue-00);
+  --tl-icon-default: var(--tl-foundations-neutral-90);
+  --tl-icon-default-inverse: var(--tl-foundations-neutral-0);
+  --tl-icon-secondary: var(--tl-foundations-neutral-70);
+  --tl-icon-action: var(--tl-foundations-neutral-90);
+  --tl-icon-promote: var(--tl-foundations-tan-100);
+  --tl-icon-default-disabled: var(--tl-foundations-neutral-90-30);
+  --tl-icon-default-inverse-disabled: var(--tl-foundations-neutral-0-70);
+  --tl-border-default: var(--tl-foundations-gray-30);
+  --tl-border-default-inverse: var(--tl-foundations-neutral-0);
+  --tl-border-input: var(--tl-foundations-neutral-40);
+  --tl-border-subtle: var(--tl-foundations-neutral-40-35);
+  --tl-border-focus: var(--tl-foundations-neutral-90);
+  --tl-border-tab-focus: var(--tl-focus-tab-focus-blue);
+  --tl-border-disabled: var(--tl-foundations-neutral-40-40);
+  --tl-border-pressed: var(--tl-foundations-neutral-20);
+  --tl-brand-default: var(--tl-brand-orange-50);
+  --tl-brand-secondary: var(--tl-brand-orange-100);
+  --tl-brand-fill: var(--tl-brand-orange-00);
+  --tl-status-success: var(--tl-brand-green-60);
+  --tl-status-error: var(--tl-brand-orange-100);
+  --tl-surface-default: var(--tl-foundations-neutral-0);
+  --tl-surface-secondary: var(--tl-foundations-neutral-10);
+  /* TL / Dimension (VariableCollectionId:570:57) */
+  --tl-radius-none: 0;
+  --tl-radius-x-small: 4px;
+  --tl-radius-small: 8px;
+  --tl-radius-medium: 12px;
+  --tl-radius-large: 16px;
+  --tl-radius-x-large: 20px;
+  --tl-radius-xx-large: 24px;
+  --tl-radius-capsule: 800px;
+  --tl-space-none: 0;
+  --tl-space-xxx-small: 2px;
+  --tl-space-xx-small: 4px;
+  --tl-space-x-small: 8px;
+  --tl-space-small: 12px;
+  --tl-space-medium: 16px;
+  --tl-space-medium-large: 20px;
+  --tl-space-large: 24px;
+  --tl-space-x-large: 28px;
+  --tl-space-xx-large: 32px;
+  --tl-border-width-none: 0;
+  --tl-border-width-small: 1px;
+  --tl-border-width-medium: 2px;
+  --tl-border-width-large: 3px;
+  --tl-border-width-x-large: 4px;
+  --tl-icon-size-xx-small: 8px;
+  --tl-icon-size-x-small: 12px;
+  --tl-icon-size-small: 16px;
+  --tl-icon-size-medium: 24px;
+  --tl-icon-size-large: 32px;
+  --tl-icon-size-x-large: 40px;
+  /* Text styles (TL/*): Google Sans Flex */
+  --tl-font-family: "Google Sans Flex", system-ui, sans-serif;
+  --tl-type-display-1-regular: 400 50px/60px var(--tl-font-family);
+  --tl-type-display-1-medium: 500 50px/60px var(--tl-font-family);
+  --tl-type-display-2-regular: 400 38px/46px var(--tl-font-family);
+  --tl-type-display-2-medium: 500 38px/46px var(--tl-font-family);
+  --tl-type-display-3-regular: 400 30px/36px var(--tl-font-family);
+  --tl-type-display-3-medium: 500 30px/36px var(--tl-font-family);
+  --tl-type-head-1-regular: 400 26px/32px var(--tl-font-family);
+  --tl-type-head-1-medium: 500 26px/32px var(--tl-font-family);
+  --tl-type-head-2-regular: 400 22px/26px var(--tl-font-family);
+  --tl-type-head-2-medium: 500 22px/26px var(--tl-font-family);
+  --tl-type-head-3-regular: 400 18px/22px var(--tl-font-family);
+  --tl-type-head-3-medium: 500 18px/22px var(--tl-font-family);
+  --tl-type-body-regular: 400 16px/20px var(--tl-font-family);
+  --tl-type-body-semi: 500 16px/20px var(--tl-font-family);
+  --tl-type-body-link: 600 16px/20px var(--tl-font-family);
+  --tl-type-subtext-regular: 400 14px/18px var(--tl-font-family);
+  --tl-type-subtext-semi: 500 14px/18px var(--tl-font-family);
+  --tl-type-subtext-link: 600 14px/18px var(--tl-font-family);
+  --tl-type-label-regular: 400 12px/16px var(--tl-font-family);
+  --tl-type-label-regular-caps: 400 12px/16px var(--tl-font-family);
+  --tl-type-label-semi: 500 12px/16px var(--tl-font-family);
+  --tl-type-label-semi-caps: 500 12px/16px var(--tl-font-family);
+  --tl-type-label-link: 600 12px/16px var(--tl-font-family);
+  --tl-type-label-promo-link: 400 12px/16px var(--tl-font-family);
+  --tl-type-special-login-code: 400 22px/22px var(--tl-font-family);
+  /* Effect styles (TL/Elevation/*) */
+  --tl-elevation-1: inset 0px 1px 0px 0px rgba(196, 179, 160, 0.8);
+  --tl-elevation-2: 0px 2px 4px -1px rgba(0, 0, 0, 0.13), 0px 4px 5px 0px rgba(0, 0, 0, 0.1), 0px 1px 10px 0px rgba(0, 0, 0, 0.08);
+  --tl-elevation-3: 0px 0.4385px 0.3787px 0px rgba(37, 37, 37, 0.02), 0px 0.9963px 0.8605px 0px rgba(37, 37, 37, 0.03), 0px 1.7341px 1.4976px 0px rgba(37, 37, 37, 0.04), 0px 2.7547px 2.3791px 0px rgba(37, 37, 37, 0.05), 0px 4.2504px 3.6708px 0px rgba(37, 37, 37, 0.06), 0px 6.6324px 5.7279px 0px rgba(37, 37, 37, 0.07), 0px 11.0107px 9.5093px 0px rgba(37, 37, 37, 0.08), 0px 22px 19px 0px rgba(37, 37, 37, 0.1);
+  /* Paint styles (TL/Gradient/*). Angle from the Figma gradient transform (square-box approximation). */
+  --tl-gradient-local-orange: linear-gradient(90deg, #FFA788 0%, #FF4C00 100%);
+  --tl-gradient-teal: linear-gradient(226deg, #1F5959 0%, #3DB2B2 100%);
+  --tl-gradient-white-gradient-fab: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.75) 43%, #FFFFFF 76%);
+  --tl-gradient-ai: linear-gradient(140deg, #FF4C00 0%, #C65090 44%, #6166DF 100%);
+  --tl-gradient-wallet: linear-gradient(270deg, #1CA36D 5%, #006C61 71%);
+}
+
+.tl-type-display-1-regular { font: var(--tl-type-display-1-regular); }
+.tl-type-display-1-medium { font: var(--tl-type-display-1-medium); }
+.tl-type-display-2-regular { font: var(--tl-type-display-2-regular); }
+.tl-type-display-2-medium { font: var(--tl-type-display-2-medium); }
+.tl-type-display-3-regular { font: var(--tl-type-display-3-regular); }
+.tl-type-display-3-medium { font: var(--tl-type-display-3-medium); }
+.tl-type-head-1-regular { font: var(--tl-type-head-1-regular); }
+.tl-type-head-1-medium { font: var(--tl-type-head-1-medium); }
+.tl-type-head-2-regular { font: var(--tl-type-head-2-regular); }
+.tl-type-head-2-medium { font: var(--tl-type-head-2-medium); }
+.tl-type-head-3-regular { font: var(--tl-type-head-3-regular); }
+.tl-type-head-3-medium { font: var(--tl-type-head-3-medium); }
+.tl-type-body-regular { font: var(--tl-type-body-regular); }
+.tl-type-body-semi { font: var(--tl-type-body-semi); }
+.tl-type-body-link { font: var(--tl-type-body-link); text-decoration: underline; }
+.tl-type-subtext-regular { font: var(--tl-type-subtext-regular); }
+.tl-type-subtext-semi { font: var(--tl-type-subtext-semi); }
+.tl-type-subtext-link { font: var(--tl-type-subtext-link); text-decoration: underline; }
+.tl-type-label-regular { font: var(--tl-type-label-regular); }
+.tl-type-label-regular-caps { font: var(--tl-type-label-regular-caps); text-transform: uppercase; }
+.tl-type-label-semi { font: var(--tl-type-label-semi); }
+.tl-type-label-semi-caps { font: var(--tl-type-label-semi-caps); text-transform: uppercase; }
+.tl-type-label-link { font: var(--tl-type-label-link); text-decoration: underline; }
+.tl-type-label-promo-link { font: var(--tl-type-label-promo-link); text-decoration: underline; letter-spacing: 0.4px; }
+.tl-type-special-login-code { font: var(--tl-type-special-login-code); }
